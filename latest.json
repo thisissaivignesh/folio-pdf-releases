@@ -1,0 +1,16 @@
+{
+ "version": "1.6.0",
+ "engine": "6f3bfa2d1b0a6e0b",
+ "published": "2026-12-19",
+ "notes": "- **Clickable links.** Links in documents now work: click one and it opens in your web browser (whichever browser Windows uses by default, e.g. Chrome). The pointer turns into a hand over a link and shows where it goes. Web addresses that are only printed as text, including long ones that wrap onto the next line in tables, work too, as do links to other pages in the same document.\n- Click links with the Select or Hand tool; with any other tool (drawing, highlighting\u2026) hold Ctrl and click, so you never open a link by accident while marking up. On a touchscreen, tap the link.\n- Word files opened without Microsoft Office now keep their links clickable too.",
+ "patch": {
+  "file": "folio-patch-1.6.0.zip",
+  "sha256": "ca94fb43ab8f3d8bef273574aaec06a44ee6c2bd80bbf9758542e1f488831855",
+  "size": 128029
+ },
+ "full": {
+  "file": "Olai-Setup-1.6.0.exe",
+  "sha256": "8a611e63fa1687e7ee0ee0d7aad90375e925d33c06d590de445438a2967b615a",
+  "size": 53185462
+ }
+}
